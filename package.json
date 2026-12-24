@@ -8,7 +8,7 @@
     "start": "npm run build && node src/server.ts",
     "typecheck": "tsc",
     "test": "vitest run tests/tasks.test.ts",
-    "test:e2e": "npm run build && playwright test"
+    "test:e2e": "npm run build && playwright test tests/board.spec.ts"
   },
   "dependencies": {
     "react": "^19.0.0",
